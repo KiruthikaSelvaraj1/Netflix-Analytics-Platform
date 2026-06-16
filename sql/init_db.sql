@@ -1,0 +1,3 @@
+-- Run as a superuser or via psql: CREATE DATABASE netflix_db;
+-- Example:
+-- psql -U postgres -c "CREATE DATABASE netflix_db OWNER postgres;"

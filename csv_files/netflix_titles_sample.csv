@@ -1,0 +1,6 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Example Movie,John Doe,"Actor A, Actor B",United States,"September 1, 2019",2019,PG-13,90 min,"Dramas, International Movies",An example movie.
+s2,TV Show,Example Show,Jane Smith,Actor C,United Kingdom,"July 10, 2018",2018,TV-MA,3 Seasons,TV Dramas,An example TV show.
+s3,Movie,Null Director Movie,,Actor D,India,,2020,PG,100 min,Dramas,Missing director example.
+s4,Movie,Duplicate Movie,Alice,Actor E,United States,"March 5, 2021",2021,PG,95 min,Comedies,First duplicate.
+s4,Movie,Duplicate Movie,Alice,Actor E,United States,"March 5, 2021",2021,PG,95 min,Comedies,Second duplicate.

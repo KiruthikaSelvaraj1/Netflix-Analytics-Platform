@@ -1,0 +1,10 @@
+__pycache__/
+env/
+.env
+venv/
+data/
+*.pyc
+.DS_Store
+.vscode/
+*.db
+netflix_titles.csv
